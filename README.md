@@ -32,4 +32,5 @@ By default:
 4. In browser open `192.168.4.1` and you should see a web client to configure and control tool like this:
    The Web Ui for the project was taken from Wifimanager.h and risinek's webui for his own tool.
    We used this because our display was not working properly.
+   
    ![ui-config](https://github.com/HimuCodes/Slipper-Zero/assets/110077858/dd2774c0-cb54-472e-a946-e1901a7b40a9)
